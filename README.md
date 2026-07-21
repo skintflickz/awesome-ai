@@ -417,6 +417,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Google Research Blog**](https://research.google/blog/) — Google AI research.
 * [**Hugging Face Blog**](https://huggingface.co/blog) — open-source AI updates.
 * [**One Useful Thing (Ethan Mollick)**](https://www.oneusefulthing.org/) — practical AI essays for non-engineers.
+* [**summos.space (D.P.)**](https://summos.space/) — Field notes on catching AI hallucination, sycophancy, and drift, logged verbatim across a real long-running AI collaboration.
 
 ---
 
